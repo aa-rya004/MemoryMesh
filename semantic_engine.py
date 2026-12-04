@@ -5,7 +5,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 # Load the previously downloaded model from local cache
 model = SentenceTransformer(
     "all-MiniLM-L6-v2",
-    local_files_only=True
+    local_files_only=False
 )
 
 
